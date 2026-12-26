@@ -1,32 +1,32 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T04:44:51.100Z",
+  "generatedAt": "2026-12-26T11:27:58.871Z",
   "offers": [],
   "statuses": [
     {
       "id": "tazecicek-public",
-      "checkedAt": "2026-12-26T04:44:51.100Z",
+      "checkedAt": "2026-12-26T11:27:58.871Z",
       "success": 0,
       "failed": 0,
       "message": "Kaynak erişim kısıtı nedeniyle devre dışı."
     },
     {
       "id": "incehesap-public",
-      "checkedAt": "2026-12-26T04:44:51.100Z",
+      "checkedAt": "2026-12-26T11:27:58.871Z",
       "success": 0,
       "failed": 0,
       "message": "Kaynak erişim kısıtı nedeniyle devre dışı."
     },
     {
       "id": "cicekmarket-public",
-      "checkedAt": "2026-12-26T04:44:51.100Z",
+      "checkedAt": "2026-12-26T11:27:58.871Z",
       "success": 0,
       "failed": 0,
       "message": "Yeniden yayın koşulları incelemesi tamamlanmadı; fiyat toplama ve yayın kapalı."
     },
     {
       "id": "gaming-public",
-      "checkedAt": "2026-12-26T04:44:51.100Z",
+      "checkedAt": "2026-12-26T11:27:58.871Z",
       "success": 0,
       "failed": 0,
       "message": "Madde 2.2 izinsiz yeniden yayını kısıtlıyor; fiyat yayını kapalı."
